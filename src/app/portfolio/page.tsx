@@ -184,7 +184,6 @@ const CATEGORIES: PortfolioCategory[] = [
         [
           'social-christmas-night-of-worship',
           'social-first-fridays-palms',
-          'social-first-fridays-beach',
           'social-small-groups',
           'social-fathers-day',
           'social-21-days-prayer-fasting',
@@ -213,6 +212,7 @@ const CATEGORIES: PortfolioCategory[] = [
           'social-smp-28',
           'social-smp-35',
           'social-smp-40',
+          'social-first-fridays-beach',
         ],
         'Social media',
         'Social media graphic',
