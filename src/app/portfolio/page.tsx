@@ -91,6 +91,10 @@ const CATEGORIES: PortfolioCategory[] = [
     aspectClass: 'aspect-video',
     items: build(
       [
+        'announcements-christmas-at-one-church',
+        'announcements-leadership-cohort',
+        'announcements-pastoral-care-card',
+        'announcements-school-supply-outreach',
         'announcements-baptism',
         'announcements-easter-services',
         'announcements-21-day-focus',
@@ -106,6 +110,18 @@ const CATEGORIES: PortfolioCategory[] = [
       ],
       'Announcement',
       'Announcement graphic',
+    ),
+  },
+  {
+    key: 'kids-youth',
+    title: 'Kids and youth',
+    description:
+      'Bright, playful graphics for kids ministry and youth nights, from games and events to weekly screens.',
+    aspectClass: 'aspect-video',
+    items: build(
+      ['kids-tic-tac-go', 'kids-taco-toss', 'kids-4-way-traffic-jam'],
+      'Kids & youth',
+      'Kids and youth graphic',
     ),
   },
   {
@@ -201,7 +217,7 @@ export default function PortfolioPage() {
     <>
       <PageIntro eyebrow="Portfolio" title="See the work.">
         <p>
-          Sermon series, announcements, logos and branding, social media, signage and print. Click any piece to see it full size.
+          Sermon series, announcements, kids and youth, logos and branding, social media, signage and print. Click any piece to see it full size.
         </p>
       </PageIntro>
 
