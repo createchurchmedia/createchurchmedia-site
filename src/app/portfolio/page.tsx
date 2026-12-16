@@ -32,6 +32,13 @@ const CAPTIONS: Record<string, string> = {
   'kids-frontier-station': 'This is VBS branding.',
 }
 
+// Tall pieces that need a taller tile than their section's default, keyed by
+// file slug, so they show at a readable size without clicking.
+const TILE_ASPECT: Record<string, string> = {
+  'cards-youth-sundays-banner': 'aspect-[3/4]',
+  'cards-youth-leadership-center-banner': 'aspect-[3/4]',
+}
+
 // Build the Piece list for a category from bare file slugs (without the
 // /portfolio/ prefix or extension). `label` is the per-tile caption; `altLead`
 // is woven into each alt string.
@@ -48,6 +55,7 @@ function build(
       alt: `${altLead}: ${name}`,
       category: label,
       ...(CAPTIONS[file] ? { caption: CAPTIONS[file] } : {}),
+      ...(TILE_ASPECT[file] ? { aspectClass: TILE_ASPECT[file] } : {}),
     }
   })
 }

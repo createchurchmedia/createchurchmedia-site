@@ -12,6 +12,8 @@ export type Piece = {
   category: string
   /** Optional note shown under the piece when it is opened full size. */
   caption?: string
+  /** Optional tile shape for this piece, overriding its category's aspectClass. */
+  aspectClass?: string
 }
 
 export type PortfolioCategory = {
@@ -268,7 +270,7 @@ function CategorySection({
           <FadeIn as="li" key={piece.src} scaleIn>
             <Tile
               piece={piece}
-              aspectClass={category.aspectClass}
+              aspectClass={piece.aspectClass ?? category.aspectClass}
               onOpen={() => onOpen(startIndex + i)}
             />
           </FadeIn>
