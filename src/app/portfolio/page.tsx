@@ -216,6 +216,7 @@ const CATEGORIES: PortfolioCategory[] = [
         'cards-sunday-services-banner',
         'cards-youth-sundays-banner',
         'cards-youth-leadership-center-banner',
+        'cards-one-church-service-banner',
         'cards-give-here',
         'cards-welcome-card-sunset',
         'cards-connect-card-soft-teal',
