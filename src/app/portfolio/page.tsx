@@ -16,7 +16,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata: Metadata = buildMetadata({
   title: 'Portfolio',
   description:
-    'See the work. Sermon series, announcements, kids and youth, logos and branding, and social media designed by Emily Farmer for churches across the country.',
+    'See the work. Sermon series, announcements, kids and youth, logos and branding, social media, cards, banners and signage designed by Emily Farmer for churches across the country.',
   path: '/portfolio',
 })
 
@@ -77,7 +77,6 @@ const CATEGORIES: PortfolioCategory[] = [
           'sermon-this-is-church',
           'sermon-faq',
           'sermon-series-asset',
-          'sermon-series-shot-1',
           'sermon-series-shot-2',
           'sermon-series-shot-3',
           'sermon-series-shot-4',
@@ -154,8 +153,6 @@ const CATEGORIES: PortfolioCategory[] = [
         'kids-10-40-experience',
         'kids-home-court',
         'kids-parenting-disciples',
-        'kids-find-purpose-card',
-        'kids-youth-sundays-banner',
       ],
       'Kids & youth',
       'Kids and youth graphic',
@@ -233,7 +230,6 @@ const CATEGORIES: PortfolioCategory[] = [
           'youth-open-conversations',
           'youth-shot-1',
           'youth-shot-2',
-          'youth-shot-3',
           'youth-shot-4',
           'youth-shot-5',
         ],
@@ -242,6 +238,23 @@ const CATEGORIES: PortfolioCategory[] = [
       ),
     ],
   },
+  {
+    key: 'cards-banners-signage',
+    title: 'Cards, banners and signage',
+    description:
+      'Connect cards, retractable banners and print pieces, formatted for your printer at the right size.',
+    aspectClass: 'aspect-[3/4]',
+    items: build(
+      [
+        'cards-find-purpose',
+        'cards-sunday-services-banner',
+        'cards-youth-sundays-banner',
+        'cards-youth-leadership-center-banner',
+      ],
+      'Cards, banners & signage',
+      'Print design',
+    ),
+  },
 ]
 
 export default function PortfolioPage() {
@@ -249,7 +262,7 @@ export default function PortfolioPage() {
     <>
       <PageIntro eyebrow="Portfolio" title="See the work.">
         <p>
-          Sermon series, announcements, kids and youth, logos and branding, and social media. Click any piece to see it full size.
+          Sermon series, announcements, kids and youth, logos and branding, social media, cards, banners and signage. Click any piece to see it full size.
         </p>
       </PageIntro>
 
