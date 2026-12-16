@@ -161,27 +161,6 @@ const CATEGORIES: PortfolioCategory[] = [
     ),
   },
   {
-    key: 'logos-branding',
-    title: 'Logos and branding',
-    description:
-      'Church logos, sub-brands and full identity systems built to last across every surface.',
-    aspectClass: 'aspect-[4/3]',
-    items: build(
-      [
-        'logos-biblical-counseling-training',
-        'logos-santa-maria-young-adults',
-        'logos-local-church',
-        'logos-logo-1',
-        'logos-logo-2',
-        'logos-logo-4',
-        'logos-logo-5',
-        'logos-logo-8',
-      ],
-      'Logo & branding',
-      'Logo design',
-    ),
-  },
-  {
     key: 'social-media',
     title: 'Social media',
     description:
@@ -238,9 +217,33 @@ const CATEGORIES: PortfolioCategory[] = [
         'cards-youth-sundays-banner',
         'cards-youth-leadership-center-banner',
         'cards-give-here',
+        'cards-welcome-card-sunset',
+        'cards-connect-card-soft-teal',
+        'cards-connect-card-bold-black',
       ],
       'Cards, banners & signage',
       'Print design',
+    ),
+  },
+  {
+    key: 'logos-branding',
+    title: 'Logos and branding',
+    description:
+      'Church logos, sub-brands and full identity systems built to last across every surface.',
+    aspectClass: 'aspect-[4/3]',
+    items: build(
+      [
+        'logos-biblical-counseling-training',
+        'logos-santa-maria-young-adults',
+        'logos-local-church',
+        'logos-logo-1',
+        'logos-logo-2',
+        'logos-logo-4',
+        'logos-logo-5',
+        'logos-logo-8',
+      ],
+      'Logo & branding',
+      'Logo design',
     ),
   },
 ]
