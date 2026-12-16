@@ -99,6 +99,7 @@ const CATEGORIES: PortfolioCategory[] = [
         'announcements-womens-christmas-tea',
         'announcements-christmas-party',
         'announcements-holiday-market',
+        'announcements-community-food-box',
         'announcements-baptism',
         'announcements-easter-services',
         'announcements-21-day-focus',
@@ -131,6 +132,12 @@ const CATEGORIES: PortfolioCategory[] = [
         'kids-mega-football',
         'kids-no-thumbs-challenge',
         'kids-family-christmas-party',
+        'kids-counter-culture',
+        'kids-frontier-station',
+        'kids-unto-us-a-child-is-born',
+        'kids-lego-drive',
+        'kids-baby-bottle-fundraiser',
+        'kids-youth-welcome-weeks',
       ],
       'Kids & youth',
       'Kids and youth graphic',
@@ -166,6 +173,9 @@ const CATEGORIES: PortfolioCategory[] = [
     items: [
       ...build(
         [
+          'social-christmas-night-of-worship',
+          'social-first-fridays-palms',
+          'social-first-fridays-beach',
           'social-1-peter',
           'social-strong-men',
           'social-summer-sundays',
