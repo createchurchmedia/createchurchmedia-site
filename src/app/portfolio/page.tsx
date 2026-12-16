@@ -151,9 +151,10 @@ const CATEGORIES: PortfolioCategory[] = [
     aspectClass: 'aspect-[4/3]',
     items: build(
       [
+        'logos-biblical-counseling-training',
+        'logos-santa-maria-young-adults',
         'logos-logo-1',
         'logos-logo-2',
-        'logos-logo-3',
         'logos-logo-4',
         'logos-logo-5',
         'logos-logo-6',
@@ -176,6 +177,7 @@ const CATEGORIES: PortfolioCategory[] = [
           'social-christmas-night-of-worship',
           'social-first-fridays-palms',
           'social-first-fridays-beach',
+          'social-small-groups',
           'social-1-peter',
           'social-strong-men',
           'social-summer-sundays',
