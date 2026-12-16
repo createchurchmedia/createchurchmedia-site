@@ -16,7 +16,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata: Metadata = buildMetadata({
   title: 'Portfolio',
   description:
-    'See the work. Sermon series, announcements, logos and branding, social media, signage and print designed by Emily Farmer for churches across the country.',
+    'See the work. Sermon series, announcements, kids and youth, logos and branding, and social media designed by Emily Farmer for churches across the country.',
   path: '/portfolio',
 })
 
@@ -169,6 +169,7 @@ const CATEGORIES: PortfolioCategory[] = [
       [
         'logos-biblical-counseling-training',
         'logos-santa-maria-young-adults',
+        'logos-local-church',
         'logos-logo-1',
         'logos-logo-2',
         'logos-logo-4',
@@ -193,6 +194,17 @@ const CATEGORIES: PortfolioCategory[] = [
           'social-first-fridays-palms',
           'social-first-fridays-beach',
           'social-small-groups',
+          'social-fathers-day',
+          'social-21-days-prayer-fasting',
+          'social-give-here',
+          'social-service-canceled',
+          'social-sermons-apple-spotify',
+          'social-one-church-podcast',
+          'social-baptism-sunday',
+          'social-easter',
+          'social-joy-to-the-world',
+          'social-circles',
+          'social-good-friday',
           'social-1-peter',
           'social-strong-men',
           'social-summer-sundays',
@@ -228,26 +240,6 @@ const CATEGORIES: PortfolioCategory[] = [
       ),
     ],
   },
-  {
-    key: 'signage-print',
-    title: 'Signage and print',
-    description:
-      'Lobby signs, banners and print-ready collateral, formatted for your printer at the right size.',
-    aspectClass: 'aspect-[3/4]',
-    items: build(
-      [
-        'signage-guest-reception',
-        'signage-service-announcement',
-        'signage-shot-1',
-        'signage-shot-2',
-        'signage-shot-3',
-        'signage-shot-4',
-        'signage-shot-5',
-      ],
-      'Signage & print',
-      'Signage and print',
-    ),
-  },
 ]
 
 export default function PortfolioPage() {
@@ -255,7 +247,7 @@ export default function PortfolioPage() {
     <>
       <PageIntro eyebrow="Portfolio" title="See the work.">
         <p>
-          Sermon series, announcements, kids and youth, logos and branding, social media, signage and print. Click any piece to see it full size.
+          Sermon series, announcements, kids and youth, logos and branding, and social media. Click any piece to see it full size.
         </p>
       </PageIntro>
 
