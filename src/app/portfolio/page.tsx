@@ -60,7 +60,6 @@ const CATEGORIES: PortfolioCategory[] = [
           'sermon-good-news',
           'sermon-come-and-see',
           'sermon-jesus-withdrew',
-          'sermon-come-and-see-watercolor',
           'sermon-malachi',
           'sermon-love-your-neighbor',
           'sermon-joy-in-every-season',
@@ -81,6 +80,7 @@ const CATEGORIES: PortfolioCategory[] = [
         'Sermon series art',
       ),
       ...build(['sermon-trees-11'], 'Sermon series', 'Sermon series art', 'jpg'),
+      ...build(['sermon-come-and-see-watercolor'], 'Sermon series', 'Sermon series art'),
     ],
   },
   {
