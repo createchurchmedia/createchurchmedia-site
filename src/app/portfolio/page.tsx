@@ -154,6 +154,8 @@ const CATEGORIES: PortfolioCategory[] = [
         'kids-10-40-experience',
         'kids-home-court',
         'kids-parenting-disciples',
+        'kids-find-purpose-card',
+        'kids-youth-sundays-banner',
       ],
       'Kids & youth',
       'Kids and youth graphic',
