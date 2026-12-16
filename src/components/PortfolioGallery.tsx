@@ -269,18 +269,17 @@ function CategorySection({
       </ul>
 
       {hasMore ? (
-        <div className="mt-8">
+        <div className="mt-10 flex justify-center rounded-2xl bg-white px-4 py-5 shadow-[0_4px_24px_rgba(0,0,0,0.08)] ring-1 ring-neutral-200">
           <button
             type="button"
             onClick={() => setExpanded((v) => !v)}
-            className="group relative isolate inline-flex items-center gap-1.5 text-base font-medium text-neutral-950"
+            aria-expanded={expanded}
+            className="inline-flex items-center gap-2 rounded-full bg-neutral-950 px-8 py-3.5 text-lg font-semibold text-white transition-colors hover:bg-[var(--color-cta)] hover:text-neutral-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
           >
-            <span className="underline decoration-dashed underline-offset-4 decoration-neutral-400 transition-colors group-hover:decoration-[var(--color-cta)]">
-              {expanded ? 'Show fewer' : `Show ${hiddenCount} more`}
-            </span>
+            <span>{expanded ? 'Show fewer' : `Show ${hiddenCount} more`}</span>
             <span
               aria-hidden="true"
-              className={`transition-transform duration-200 ${expanded ? '-rotate-90' : 'rotate-90'}`}
+              className={`text-xl leading-none transition-transform duration-200 ${expanded ? '-rotate-90' : 'rotate-90'}`}
             >
               &rsaquo;
             </span>
