@@ -16,7 +16,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata: Metadata = buildMetadata({
   title: 'Portfolio',
   description:
-    'See the work. Sermon series, announcements, kids and youth, logos and branding, social media, cards, banners and signage designed by Emily Farmer for churches across the country.',
+    'See the work. Sermon series, announcements, kids and youth, social media, cards, banners and signage, and logos and branding designed by Emily Farmer for churches across the country.',
   path: '/portfolio',
 })
 
@@ -253,7 +253,7 @@ export default function PortfolioPage() {
     <>
       <PageIntro eyebrow="Portfolio" title="See the work.">
         <p>
-          Sermon series, announcements, kids and youth, logos and branding, social media, cards, banners and signage. Click any piece to see it full size.
+          Sermon series, announcements, kids and youth, social media, cards, banners and signage, and logos and branding. Click any piece to see it full size.
         </p>
       </PageIntro>
 
