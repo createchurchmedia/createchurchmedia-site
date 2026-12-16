@@ -119,7 +119,15 @@ const CATEGORIES: PortfolioCategory[] = [
       'Bright, playful graphics for kids ministry and youth nights, from games and events to weekly screens.',
     aspectClass: 'aspect-video',
     items: build(
-      ['kids-tic-tac-go', 'kids-taco-toss', 'kids-4-way-traffic-jam'],
+      [
+        'kids-tic-tac-go',
+        'kids-taco-toss',
+        'kids-4-way-traffic-jam',
+        'kids-stack-em-cup-tower',
+        'kids-mega-football',
+        'kids-no-thumbs-challenge',
+        'kids-family-christmas-party',
+      ],
       'Kids & youth',
       'Kids and youth graphic',
     ),
