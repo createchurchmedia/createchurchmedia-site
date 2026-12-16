@@ -100,6 +100,7 @@ const CATEGORIES: PortfolioCategory[] = [
         'announcements-christmas-party',
         'announcements-holiday-market',
         'announcements-community-food-box',
+        'signage-holiday-food',
         'announcements-baptism',
         'announcements-easter-services',
         'announcements-21-day-focus',
@@ -222,7 +223,6 @@ const CATEGORIES: PortfolioCategory[] = [
     items: build(
       [
         'signage-guest-reception',
-        'signage-holiday-food',
         'signage-service-announcement',
         'signage-shot-1',
         'signage-shot-2',
