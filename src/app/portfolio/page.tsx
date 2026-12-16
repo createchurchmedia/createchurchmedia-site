@@ -129,6 +129,8 @@ const CATEGORIES: PortfolioCategory[] = [
     aspectClass: 'aspect-video',
     items: build(
       [
+        'youth-shot-2',
+        'youth-shot-4',
         'kids-tic-tac-go',
         'kids-taco-toss',
         'kids-4-way-traffic-jam',
@@ -150,8 +152,6 @@ const CATEGORIES: PortfolioCategory[] = [
         'youth-timothy',
         'youth-open-conversations',
         'youth-shot-1',
-        'youth-shot-2',
-        'youth-shot-4',
         'youth-shot-5',
         'cards-youth-sundays-banner',
         'cards-youth-leadership-center-banner',
