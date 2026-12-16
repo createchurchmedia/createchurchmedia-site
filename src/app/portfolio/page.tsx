@@ -60,6 +60,7 @@ const CATEGORIES: PortfolioCategory[] = [
           'sermon-good-news',
           'sermon-come-and-see',
           'sermon-jesus-withdrew',
+          'sermon-chapters',
           'sermon-malachi',
           'sermon-love-your-neighbor',
           'sermon-joy-in-every-season',
