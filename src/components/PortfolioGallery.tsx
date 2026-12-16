@@ -10,6 +10,8 @@ export type Piece = {
   src: string
   alt: string
   category: string
+  /** Optional note shown under the piece when it is opened full size. */
+  caption?: string
 }
 
 export type PortfolioCategory = {
@@ -177,6 +179,11 @@ function Lightbox({
             {index + 1} / {pieces.length}
           </span>
         </figcaption>
+        {piece.caption ? (
+          <p className="mt-3 text-center text-base font-medium text-white">
+            {piece.caption}
+          </p>
+        ) : null}
       </motion.figure>
     </motion.div>,
     document.body,

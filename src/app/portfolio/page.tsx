@@ -27,6 +27,11 @@ function titleCase(slug: string): string {
     .join(' ')
 }
 
+// Notes shown under a piece when it is opened full size, keyed by file slug.
+const CAPTIONS: Record<string, string> = {
+  'kids-frontier-station': 'This is VBS branding.',
+}
+
 // Build the Piece list for a category from bare file slugs (without the
 // /portfolio/ prefix or extension). `label` is the per-tile caption; `altLead`
 // is woven into each alt string.
@@ -42,6 +47,7 @@ function build(
       src: `/portfolio/${file}.${ext}`,
       alt: `${altLead}: ${name}`,
       category: label,
+      ...(CAPTIONS[file] ? { caption: CAPTIONS[file] } : {}),
     }
   })
 }
@@ -134,12 +140,12 @@ const CATEGORIES: PortfolioCategory[] = [
         'kids-tic-tac-go',
         'kids-taco-toss',
         'kids-4-way-traffic-jam',
-        'kids-stack-em-cup-tower',
+        'kids-frontier-station',
         'kids-mega-football',
         'kids-no-thumbs-challenge',
         'kids-family-christmas-party',
         'kids-counter-culture',
-        'kids-frontier-station',
+        'kids-stack-em-cup-tower',
         'kids-unto-us-a-child-is-born',
         'kids-lego-drive',
         'kids-baby-bottle-fundraiser',
