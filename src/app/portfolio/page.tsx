@@ -16,7 +16,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata: Metadata = buildMetadata({
   title: 'Portfolio',
   description:
-    'See the work. Sermon series, announcements, kids, youth, social media, cards, banners and signage, and logos and branding designed by Emily Farmer for churches across the country.',
+    'See the work. Sermon series, announcements, kids, youth, social media, cards and print, banners and signage, and logos and branding designed by Emily Farmer for churches across the country.',
   path: '/portfolio',
 })
 
@@ -232,10 +232,10 @@ const CATEGORIES: PortfolioCategory[] = [
     ],
   },
   {
-    key: 'cards-banners-signage',
-    title: 'Cards, banners and signage',
+    key: 'cards-print',
+    title: 'Cards and print',
     description:
-      'Connect cards, retractable banners and print pieces, formatted for your printer at the right size.',
+      'Connect cards, welcome cards and print pieces, formatted for your printer at the right size.',
     aspectClass: 'aspect-[3/4]',
     items: build(
       [
@@ -243,14 +243,27 @@ const CATEGORIES: PortfolioCategory[] = [
         'cards-connect-card-soft-teal',
         'cards-connect-card-bold-black',
         'cards-find-purpose',
+      ],
+      'Cards & print',
+      'Print design',
+    ),
+  },
+  {
+    key: 'banners-signage',
+    title: 'Banners and signage',
+    description:
+      'Retractable banners and signs that help guests find their way, sized and ready for print.',
+    aspectClass: 'aspect-[3/4]',
+    items: build(
+      [
         'cards-sunday-services-banner',
         'cards-one-church-service-banner',
+        'cards-give-here',
         'cards-youth-sundays-banner',
         'cards-youth-leadership-center-banner',
-        'cards-give-here',
       ],
-      'Cards, banners & signage',
-      'Print design',
+      'Banners & signage',
+      'Banner and signage design',
     ),
   },
   {
@@ -281,7 +294,7 @@ export default function PortfolioPage() {
     <>
       <PageIntro eyebrow="Portfolio" title="See the work.">
         <p>
-          Sermon series, announcements, kids, youth, social media, cards, banners and signage, and logos and branding. Click any piece to see it full size.
+          Sermon series, announcements, kids, youth, social media, cards and print, banners and signage, and logos and branding. Click any piece to see it full size.
         </p>
       </PageIntro>
 
