@@ -56,17 +56,18 @@ const CATEGORIES: PortfolioCategory[] = [
     items: [
       ...build(
         [
+          'sermon-series-asset',
+          'sermon-off-the-rails',
+          'sermon-malachi',
           'sermon-the-god-who-gives',
           'sermon-good-news',
           'sermon-come-and-see',
           'sermon-jesus-withdrew',
           'sermon-chapters',
           'sermon-brighter-days-ahead',
-          'sermon-off-the-rails',
           'sermon-believe',
           'sermon-awaken',
           'sermon-reimagining-community',
-          'sermon-malachi',
           'sermon-joy-in-every-season',
           'sermon-matters-of-the-heart',
           'sermon-drive-in-church',
@@ -74,7 +75,6 @@ const CATEGORIES: PortfolioCategory[] = [
           'sermon-reset',
           'sermon-this-is-church',
           'sermon-faq',
-          'sermon-series-asset',
           'sermon-series-shot-4',
         ],
         'Sermon series',
