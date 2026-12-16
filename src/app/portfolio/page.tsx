@@ -56,6 +56,12 @@ const CATEGORIES: PortfolioCategory[] = [
     items: [
       ...build(
         [
+          'sermon-the-god-who-gives',
+          'sermon-good-news',
+          'sermon-come-and-see',
+          'sermon-first-things-first',
+          'sermon-jesus-withdrew',
+          'sermon-come-and-see-watercolor',
           'sermon-malachi',
           'sermon-love-your-neighbor',
           'sermon-joy-in-every-season',
