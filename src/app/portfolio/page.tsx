@@ -16,7 +16,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata: Metadata = buildMetadata({
   title: 'Portfolio',
   description:
-    'See the work. Sermon series, announcements, kids and youth, social media, cards, banners and signage, and logos and branding designed by Emily Farmer for churches across the country.',
+    'See the work. Sermon series, announcements, kids, youth, social media, cards, banners and signage, and logos and branding designed by Emily Farmer for churches across the country.',
   path: '/portfolio',
 })
 
@@ -136,42 +136,55 @@ const CATEGORIES: PortfolioCategory[] = [
     ),
   },
   {
-    key: 'kids-youth',
-    title: 'Kids and youth',
+    key: 'kids',
+    title: 'Kids',
     description:
-      'Bright, playful graphics for kids ministry and youth nights, from games and events to weekly screens.',
+      'Bright, playful graphics for kids ministry, VBS and family events, from games to weekly screens.',
     aspectClass: 'aspect-video',
     items: build(
       [
-        'youth-shot-2',
         'youth-shot-4',
         'kids-tic-tac-go',
         'kids-taco-toss',
         'kids-4-way-traffic-jam',
         'kids-frontier-station',
-        'cards-youth-sundays-banner',
-        'cards-youth-leadership-center-banner',
         'kids-lego-drive',
         'kids-mega-football',
         'kids-no-thumbs-challenge',
         'kids-baby-bottle-fundraiser',
-        'kids-youth-welcome-weeks',
         'kids-mission-kids',
-        'kids-bridge-youth',
-        'kids-10-40-experience',
-        'kids-home-court',
         'kids-parenting-disciples',
-        'youth-timothy',
-        'youth-open-conversations',
-        'youth-shot-1',
         'youth-shot-5',
         'kids-stack-em-cup-tower',
         'kids-unto-us-a-child-is-born',
         'kids-family-christmas-party',
+      ],
+      'Kids',
+      'Kids ministry graphic',
+    ),
+  },
+  {
+    key: 'youth',
+    title: 'Youth',
+    description:
+      'Bold graphics for student ministry, youth nights and mission trips, built to connect with teens.',
+    aspectClass: 'aspect-video',
+    items: build(
+      [
+        'youth-shot-2',
+        'cards-youth-sundays-banner',
+        'cards-youth-leadership-center-banner',
+        'kids-youth-welcome-weeks',
+        'kids-bridge-youth',
+        'kids-10-40-experience',
+        'kids-home-court',
+        'youth-timothy',
+        'youth-open-conversations',
+        'youth-shot-1',
         'kids-counter-culture',
       ],
-      'Kids & youth',
-      'Kids and youth graphic',
+      'Youth',
+      'Youth ministry graphic',
     ),
   },
   {
@@ -268,7 +281,7 @@ export default function PortfolioPage() {
     <>
       <PageIntro eyebrow="Portfolio" title="See the work.">
         <p>
-          Sermon series, announcements, kids and youth, social media, cards, banners and signage, and logos and branding. Click any piece to see it full size.
+          Sermon series, announcements, kids, youth, social media, cards, banners and signage, and logos and branding. Click any piece to see it full size.
         </p>
       </PageIntro>
 
