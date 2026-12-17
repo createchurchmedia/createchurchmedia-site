@@ -145,6 +145,7 @@ function PriceCard({
   checkoutHref,
   cta,
   badge,
+  popular,
   tone = 'light',
   className = '',
 }: {
@@ -155,20 +156,26 @@ function PriceCard({
   checkoutHref: string
   cta: string
   badge?: string
+  popular?: boolean
   tone?: keyof typeof TONES
   className?: string
 }) {
   const t = TONES[tone]
   return (
     <FadeIn className={`relative flex flex-col rounded-3xl p-10 pt-16 ${t.card} ${className}`}>
+      {popular && (
+        <div className={`absolute left-1/2 -top-4 -translate-x-1/2 whitespace-nowrap rounded-full px-5 py-2 text-sm font-semibold shadow-md ${t.badge}`}>
+          Most popular
+        </div>
+      )}
       {badge && (
         <div
-          aria-label={`Save ${badge}`}
-          className={`absolute left-1/2 -top-10 flex h-20 w-20 -translate-x-1/2 items-center justify-center rounded-full shadow-lg ${t.badge}`}
+          aria-label={`${badge} off`}
+          className={`absolute right-4 top-4 flex h-16 w-16 items-center justify-center rounded-full shadow-md ${t.badge}`}
         >
           <span className="flex flex-col items-center font-bold leading-none">
-            <span className="text-sm">Save</span>
-            <span className="mt-0.5 text-xl">{badge}</span>
+            <span className="text-lg">{badge}</span>
+            <span className="mt-0.5 text-xs">off</span>
           </span>
         </div>
       )}
@@ -257,6 +264,7 @@ export default function SubscriptionPage() {
             tagline="Pay month to month. Auto-renews each month until you cancel."
             checkoutHref="/api/checkout"
             cta="Subscribe monthly"
+            popular
             className="lg:-translate-x-4 lg:rounded-l-none lg:pl-14"
           />
         </div>
