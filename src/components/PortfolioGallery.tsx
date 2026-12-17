@@ -249,11 +249,11 @@ function CategorySection({
   const hiddenCount = category.items.length - INITIAL_VISIBLE
 
   return (
-    <section aria-labelledby={`cat-${category.key}`} className="scroll-mt-24">
+    <section aria-labelledby={`cat-${category.key}`} className="">
       <FadeIn>
         <h2
           id={`cat-${category.key}`}
-          className="font-display text-2xl font-semibold tracking-tight text-neutral-950 sm:text-3xl"
+          className="scroll-mt-24 font-display text-2xl font-semibold tracking-tight text-neutral-950 sm:text-3xl"
         >
           {category.title}
         </h2>
@@ -299,6 +299,62 @@ function CategorySection({
   )
 }
 
+function CategoryNav({ categories }: { categories: PortfolioCategory[] }) {
+  const [active, setActive] = useState<string>(categories[0]?.key ?? '')
+
+  // Highlight the section currently near the top of the screen.
+  useEffect(() => {
+    const onScroll = () => {
+      let current = categories[0]?.key ?? ''
+      for (const c of categories) {
+        const el = document.getElementById(`cat-${c.key}`)
+        if (el && el.getBoundingClientRect().top <= 160) current = c.key
+      }
+      setActive(current)
+    }
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [categories])
+
+  const jump = (key: string) => (e: React.MouseEvent) => {
+    e.preventDefault()
+    document
+      .getElementById(`cat-${key}`)
+      ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    setActive(key)
+  }
+
+  return (
+    <nav
+      aria-label="Portfolio categories"
+      className="sticky top-0 z-30 -mx-6 mb-12 border-b border-neutral-200 bg-white/95 px-6 backdrop-blur sm:mb-16 lg:-mx-8 lg:px-8"
+    >
+      <ul
+        role="list"
+        className="flex gap-2 overflow-x-auto py-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {categories.map((c) => (
+          <li key={c.key} className="shrink-0">
+            <a
+              href={`#cat-${c.key}`}
+              onClick={jump(c.key)}
+              aria-current={active === c.key ? 'true' : undefined}
+              className={
+                active === c.key
+                  ? 'block rounded-full bg-[var(--color-cta)] px-4 py-2 text-sm font-semibold whitespace-nowrap text-neutral-950'
+                  : 'block rounded-full px-4 py-2 text-sm font-medium whitespace-nowrap text-neutral-600 hover:text-neutral-950'
+              }
+            >
+              {c.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
 export function PortfolioCategories({
   categories,
 }: {
@@ -318,6 +374,7 @@ export function PortfolioCategories({
 
   return (
     <>
+      <CategoryNav categories={categories} />
       <div className="space-y-20 sm:space-y-28">
         {categories.map((category, ci) => (
           <CategorySection
