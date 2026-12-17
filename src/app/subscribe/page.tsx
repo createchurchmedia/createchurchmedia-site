@@ -222,7 +222,7 @@ export default function SubscriptionPage() {
       <ServiceJsonLd />
       <FaqJsonLd faqs={FAQS} />
 
-      <PageIntro eyebrow="One flat fee" title="Subscribe.">
+      <PageIntro eyebrow="One flat fee" title="Subscribe." mobileMosaic={false}>
         <p className="text-2xl text-neutral-700">Everything your church needs designed.</p>
         <p className="mt-4">
           A flat subscription, monthly, 6-month, or annual, with a standard seven-day turnaround. Same-day is possible depending on my availability, but not guaranteed. One designer who answers her own messages. Revisions are part of the deal.

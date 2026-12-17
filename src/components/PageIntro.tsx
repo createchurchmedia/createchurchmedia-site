@@ -12,11 +12,13 @@ export function PageIntro({
   title,
   children,
   centered = false,
+  mobileMosaic = true,
 }: {
   eyebrow?: string
   title: string
   children?: React.ReactNode
   centered?: boolean
+  mobileMosaic?: boolean
 }) {
   return (
     // Full-bleed portfolio mosaic hero, identical to the home page: a desktop
@@ -74,9 +76,11 @@ export function PageIntro({
         </FadeIn>
 
         {/* Mobile-only mosaic, rendered below the copy as on the home hero. */}
-        <FadeIn className="mt-12 md:hidden">
-          <HeroMosaic />
-        </FadeIn>
+        {mobileMosaic && (
+          <FadeIn className="mt-12 md:hidden">
+            <HeroMosaic />
+          </FadeIn>
+        )}
       </Container>
     </div>
   )

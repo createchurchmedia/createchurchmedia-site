@@ -266,7 +266,7 @@ const CATEGORIES: PortfolioCategory[] = [
 export default function PortfolioPage() {
   return (
     <>
-      <PageIntro eyebrow="Portfolio" title="See the work.">
+      <PageIntro eyebrow="Portfolio" title="See the work." mobileMosaic={false}>
         <p>
           Sermon series, announcements, kids and youth, social media, cards, banners and signage, and logos and branding. Click any piece to see it full size.
         </p>
