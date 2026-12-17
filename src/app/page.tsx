@@ -86,10 +86,6 @@ export default function HomePage() {
             </div>
           </FadeIn>
 
-          {/* Mobile-only mosaic, rendered below the hero text */}
-          <FadeIn className="mt-16 md:hidden">
-            <HeroMosaic />
-          </FadeIn>
         </Container>
       </div>
 
