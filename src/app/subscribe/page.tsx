@@ -170,12 +170,12 @@ function PriceCard({
       )}
       {badge && (
         <div
-          aria-label={`${badge} off`}
-          className={`absolute right-4 top-4 flex h-16 w-16 items-center justify-center rounded-full shadow-md ${t.badge}`}
+          aria-label={`Save ${badge}`}
+          className={`absolute right-4 top-4 flex h-20 w-20 items-center justify-center rounded-full shadow-md ${t.badge}`}
         >
           <span className="flex flex-col items-center font-bold leading-none">
-            <span className="text-lg">{badge}</span>
-            <span className="mt-0.5 text-xs">off</span>
+            <span className="text-sm">Save</span>
+            <span className="mt-0.5 text-xl">{badge}</span>
           </span>
         </div>
       )}
