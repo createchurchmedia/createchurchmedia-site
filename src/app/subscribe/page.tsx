@@ -162,7 +162,7 @@ function PriceCard({
 }) {
   const t = TONES[tone]
   return (
-    <FadeIn className={`relative flex flex-col rounded-3xl p-10 pt-16 ${t.card} ${className}`}>
+    <FadeIn className={`relative flex flex-col rounded-3xl p-10 pt-20 ${t.card} ${className}`}>
       {popular && (
         <div className={`absolute left-1/2 -top-4 -translate-x-1/2 whitespace-nowrap rounded-full px-5 py-2 text-sm font-semibold shadow-md ${t.badge}`}>
           Most popular
@@ -171,11 +171,11 @@ function PriceCard({
       {badge && (
         <div
           aria-label={`Save ${badge}`}
-          className={`absolute right-4 top-4 flex h-20 w-20 items-center justify-center rounded-full shadow-md ${t.badge}`}
+          className={`absolute right-4 top-4 flex h-24 w-24 items-center justify-center rounded-full shadow-md ${t.badge}`}
         >
           <span className="flex flex-col items-center font-bold leading-none">
-            <span className="text-sm">Save</span>
-            <span className="mt-0.5 text-xl">{badge}</span>
+            <span className="text-base">Save</span>
+            <span className="mt-1 text-2xl">{badge}</span>
           </span>
         </div>
       )}
