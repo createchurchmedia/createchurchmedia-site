@@ -52,7 +52,7 @@ export default function HomePage() {
       <div className="relative isolate overflow-hidden md:sticky md:top-0 md:z-0">
         {/* Desktop: edge-to-edge mosaic behind the copy, masked by a
             right-to-left white gradient so the left side stays clean. */}
-        <div className="hidden md:block">
+        <div>
           <HeroMosaicBackground />
         </div>
 
@@ -86,10 +86,6 @@ export default function HomePage() {
             </div>
           </FadeIn>
 
-          {/* Mobile-only mosaic, rendered below the hero text */}
-          <FadeIn className="mt-16 md:hidden">
-            <HeroMosaic />
-          </FadeIn>
         </Container>
       </div>
 

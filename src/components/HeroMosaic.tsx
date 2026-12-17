@@ -321,7 +321,7 @@ export function HeroMosaicBackground() {
       className="absolute inset-0 -z-10 overflow-hidden"
       aria-hidden="true"
     >
-      <div className="grid h-full w-full auto-rows-fr grid-cols-6 gap-1.5 sm:grid-cols-8 lg:grid-cols-10">
+      <div className="grid h-full w-full auto-rows-fr grid-cols-4 gap-1.5 sm:grid-cols-8 lg:grid-cols-10">
         {BG_TILES.map((src, i) => {
           // Column index in the 10-col desktop layout. The leftmost four columns
           // sit under the headline and CTAs.
@@ -373,10 +373,19 @@ export function HeroMosaicBackground() {
           above the tiles). It then fades slowly so colorful tiles still show on
           the right. `pointer-events-none` so it does not swallow tile hover. */}
       <div
-        className="pointer-events-none absolute inset-0"
+        className="pointer-events-none absolute inset-0 hidden md:block"
         style={{
           background:
             'linear-gradient(to right, rgba(255,255,255,1) 0%, rgba(255,255,255,1) 35%, rgba(255,255,255,0.8) 50%, rgba(255,255,255,0.3) 75%, rgba(255,255,255,0) 100%)',
+        }}
+      />
+      {/* Phones: the text spans the full width, so wash the whole mosaic with
+          white (heavier at the top where the headline is) instead. */}
+      <div
+        className="pointer-events-none absolute inset-0 md:hidden"
+        style={{
+          background:
+            'linear-gradient(to bottom, rgba(255,255,255,0.93) 0%, rgba(255,255,255,0.88) 55%, rgba(255,255,255,0.5) 100%)',
         }}
       />
       {/* Soft white fade into the page below. */}
